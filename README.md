@@ -4,7 +4,7 @@ Windows 10 / 11 向けの軽量な**拡張子別アプリランチャー ＆ ウ
 「**1つの拡張子に対して複数のアプリを登録し、ファイルを開く瞬間に使いたいアプリを選んで起動できる**」のが最大の特徴です（例：`html` ファイルに対して Edge、Chrome、Firefox を登録しておき、用途に応じて選択起動する等）。  
 また、タスクトレイから現在開いているウィンドウをシンプルに縦横等分整列する機能も備えています。
 
----
+<div align="center"><img width="298" height="275" alt="fig_lt" src="https://github.com/user-attachments/assets/b5a22c2e-787b-47e1-953d-8a468c7263f0" /></div>
 
 ## 主な機能
 
