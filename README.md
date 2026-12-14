@@ -1,4 +1,4 @@
-# lt - Launcher and TileWindows
+# LT - Launcher and TileWindows
 
 Windows 10 / 11 向けの軽量な**拡張子別アプリランチャー ＆ ウィンドウ縦横整列ユーティリティ**です。  
 「**1つの拡張子に対して複数のアプリを登録し、ファイルを開く瞬間に使いたいアプリを選んで起動できる**」のが最大の特徴です（例：`html` ファイルに対して Edge、Chrome、Firefox を登録しておき、用途に応じて選択起動する等）。  
